@@ -1,6 +1,5 @@
 streamlit
 pandas
-pycaret
+pycaret==3.3.2
 plotly
 jsonschema
-
