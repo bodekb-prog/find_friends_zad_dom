@@ -1,0 +1,1384 @@
+2025-11-15 10:06:26,500:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 10:06:26,500:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 10:06:26,500:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 10:06:26,500:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 10:08:31,974:INFO:PyCaret ClusteringExperiment
+2025-11-15 10:08:31,974:INFO:Logging name: cluster-default-name
+2025-11-15 10:08:31,974:INFO:ML Usecase: MLUsecase.CLUSTERING
+2025-11-15 10:08:31,974:INFO:version 3.3.2
+2025-11-15 10:08:31,974:INFO:Initializing setup()
+2025-11-15 10:08:31,976:INFO:self.USI: c158
+2025-11-15 10:08:31,976:INFO:self._variable_keys: {'memory', 'pipeline', 'gpu_param', 'logging_param', 'html_param', 'exp_id', 'seed', 'gpu_n_jobs_param', 'n_jobs_param', 'exp_name_log', 'X', 'data', 'log_plots_param', '_available_plots', '_ml_usecase', 'USI', 'idx'}
+2025-11-15 10:08:31,976:INFO:Checking environment
+2025-11-15 10:08:31,976:INFO:python_version: 3.11.13
+2025-11-15 10:08:31,976:INFO:python_build: ('main', 'Jun  5 2025 13:03:15')
+2025-11-15 10:08:31,976:INFO:machine: AMD64
+2025-11-15 10:08:31,976:INFO:platform: Windows-10-10.0.26100-SP0
+2025-11-15 10:08:31,977:INFO:Memory: svmem(total=6287331328, available=909971456, percent=85.5, used=5377359872, free=909971456)
+2025-11-15 10:08:31,977:INFO:Physical Core: 6
+2025-11-15 10:08:31,977:INFO:Logical Core: 12
+2025-11-15 10:08:31,977:INFO:Checking libraries
+2025-11-15 10:08:31,977:INFO:System:
+2025-11-15 10:08:31,977:INFO:    python: 3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]
+2025-11-15 10:08:31,977:INFO:executable: C:\Users\bodek\.conda\envs\od_zera_do_ai\python.exe
+2025-11-15 10:08:31,977:INFO:   machine: Windows-10-10.0.26100-SP0
+2025-11-15 10:08:31,977:INFO:PyCaret required dependencies:
+2025-11-15 10:08:31,978:INFO:                 pip: 25.2
+2025-11-15 10:08:31,978:INFO:          setuptools: 78.1.1
+2025-11-15 10:08:31,979:INFO:             pycaret: 3.3.2
+2025-11-15 10:08:31,979:INFO:             IPython: 9.5.0
+2025-11-15 10:08:31,979:INFO:          ipywidgets: 8.1.8
+2025-11-15 10:08:31,979:INFO:                tqdm: 4.67.1
+2025-11-15 10:08:31,979:INFO:               numpy: 1.26.4
+2025-11-15 10:08:31,979:INFO:              pandas: 1.5.3
+2025-11-15 10:08:31,979:INFO:              jinja2: 3.1.6
+2025-11-15 10:08:31,979:INFO:               scipy: 1.11.4
+2025-11-15 10:08:31,979:INFO:              joblib: 1.3.2
+2025-11-15 10:08:31,979:INFO:             sklearn: 1.4.2
+2025-11-15 10:08:31,979:INFO:                pyod: 2.0.5
+2025-11-15 10:08:31,979:INFO:            imblearn: 0.14.0
+2025-11-15 10:08:31,979:INFO:   category_encoders: 2.7.0
+2025-11-15 10:08:31,979:INFO:            lightgbm: 4.6.0
+2025-11-15 10:08:31,979:INFO:               numba: 0.62.1
+2025-11-15 10:08:31,979:INFO:            requests: 2.32.5
+2025-11-15 10:08:31,979:INFO:          matplotlib: 3.10.6
+2025-11-15 10:08:31,979:INFO:          scikitplot: 0.3.7
+2025-11-15 10:08:31,979:INFO:         yellowbrick: 1.5
+2025-11-15 10:08:31,979:INFO:              plotly: 6.3.0
+2025-11-15 10:08:31,979:INFO:    plotly-resampler: Not installed
+2025-11-15 10:08:31,979:INFO:             kaleido: 0.2.1
+2025-11-15 10:08:31,979:INFO:           schemdraw: 0.15
+2025-11-15 10:08:31,979:INFO:         statsmodels: 0.14.5
+2025-11-15 10:08:31,979:INFO:              sktime: 0.26.0
+2025-11-15 10:08:31,979:INFO:               tbats: 1.1.3
+2025-11-15 10:08:31,979:INFO:            pmdarima: 2.0.4
+2025-11-15 10:08:31,979:INFO:              psutil: 7.0.0
+2025-11-15 10:08:31,979:INFO:          markupsafe: 3.0.2
+2025-11-15 10:08:31,979:INFO:             pickle5: Not installed
+2025-11-15 10:08:31,980:INFO:         cloudpickle: 3.1.2
+2025-11-15 10:08:31,980:INFO:         deprecation: 2.1.0
+2025-11-15 10:08:31,980:INFO:              xxhash: 3.6.0
+2025-11-15 10:08:31,980:INFO:           wurlitzer: 3.1.1
+2025-11-15 10:08:31,980:INFO:PyCaret optional dependencies:
+2025-11-15 10:08:32,005:INFO:                shap: Not installed
+2025-11-15 10:08:32,005:INFO:           interpret: Not installed
+2025-11-15 10:08:32,005:INFO:                umap: 0.5.9.post2
+2025-11-15 10:08:32,005:INFO:     ydata_profiling: Not installed
+2025-11-15 10:08:32,005:INFO:  explainerdashboard: Not installed
+2025-11-15 10:08:32,005:INFO:             autoviz: Not installed
+2025-11-15 10:08:32,005:INFO:           fairlearn: Not installed
+2025-11-15 10:08:32,005:INFO:          deepchecks: Not installed
+2025-11-15 10:08:32,005:INFO:             xgboost: Not installed
+2025-11-15 10:08:32,005:INFO:            catboost: Not installed
+2025-11-15 10:08:32,005:INFO:              kmodes: Not installed
+2025-11-15 10:08:32,005:INFO:             mlxtend: Not installed
+2025-11-15 10:08:32,006:INFO:       statsforecast: Not installed
+2025-11-15 10:08:32,006:INFO:        tune_sklearn: Not installed
+2025-11-15 10:08:32,006:INFO:                 ray: Not installed
+2025-11-15 10:08:32,006:INFO:            hyperopt: Not installed
+2025-11-15 10:08:32,006:INFO:              optuna: Not installed
+2025-11-15 10:08:32,006:INFO:               skopt: Not installed
+2025-11-15 10:08:32,006:INFO:              mlflow: Not installed
+2025-11-15 10:08:32,006:INFO:              gradio: Not installed
+2025-11-15 10:08:32,006:INFO:             fastapi: Not installed
+2025-11-15 10:08:32,006:INFO:             uvicorn: Not installed
+2025-11-15 10:08:32,006:INFO:              m2cgen: Not installed
+2025-11-15 10:08:32,006:INFO:           evidently: Not installed
+2025-11-15 10:08:32,006:INFO:               fugue: Not installed
+2025-11-15 10:08:32,006:INFO:           streamlit: 1.51.0
+2025-11-15 10:08:32,006:INFO:             prophet: Not installed
+2025-11-15 10:08:32,006:INFO:None
+2025-11-15 10:08:32,006:INFO:Set up data.
+2025-11-15 10:08:32,014:INFO:Set up index.
+2025-11-15 10:08:32,014:INFO:Assigning column types.
+2025-11-15 10:08:32,017:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2025-11-15 10:08:32,018:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2025-11-15 10:08:32,018:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:08:32,018:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2025-11-15 10:08:32,018:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:08:32,018:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2025-11-15 10:08:32,019:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:08:32,019:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:08:32,026:INFO:Preparing preprocessing pipeline...
+2025-11-15 10:08:32,027:INFO:Set up simple imputation.
+2025-11-15 10:08:32,035:INFO:Set up encoding of ordinal features.
+2025-11-15 10:08:32,037:INFO:Set up encoding of categorical features.
+2025-11-15 10:08:32,118:INFO:Finished creating preprocessing pipeline.
+2025-11-15 10:08:32,139:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\bodek\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 Trans...
+                                    transformer=OrdinalEncoder(cols=['gender'],
+                                                               handle_missing='return_nan',
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True)))])
+2025-11-15 10:08:32,139:INFO:Creating final display dataframe.
+2025-11-15 10:08:32,191:INFO:Setup _display_container:                  Description                 Value
+0                 Session id                   123
+1        Original data shape              (229, 5)
+2     Transformed data shape             (229, 21)
+3       Categorical features                     5
+4   Rows with missing values                 13.1%
+5                 Preprocess                  True
+6            Imputation type                simple
+7         Numeric imputation                  mean
+8     Categorical imputation                  mode
+9   Maximum one-hot encoding                    -1
+10           Encoding method                  None
+11                  CPU Jobs                    -1
+12                   Use GPU                 False
+13            Log Experiment                 False
+14           Experiment Name  cluster-default-name
+15                       USI                  c158
+2025-11-15 10:08:32,200:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:08:32,200:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:08:32,200:INFO:setup() successfully completed in 0.23s...............
+2025-11-15 10:14:25,108:INFO:Initializing create_model()
+2025-11-15 10:14:25,108:INFO:create_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000027A1C27DDD0>, estimator=kmeans, num_clusters=8, fraction=0.05, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2025-11-15 10:14:25,108:INFO:Checking exceptions
+2025-11-15 10:14:25,226:INFO:Importing untrained model
+2025-11-15 10:14:25,231:INFO:K-Means Clustering Imported successfully
+2025-11-15 10:14:25,237:INFO:Fitting Model
+2025-11-15 10:14:25,570:WARNING:C:\Users\bodek\.conda\envs\od_zera_do_ai\Lib\site-packages\sklearn\cluster\_kmeans.py:1446: UserWarning: KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+  warnings.warn(
+
+2025-11-15 10:14:25,597:INFO:KMeans(random_state=123)
+2025-11-15 10:14:25,597:INFO:create_models() successfully completed......................................
+2025-11-15 10:14:25,601:INFO:Uploading results into container
+2025-11-15 10:14:25,602:INFO:Uploading model into container now
+2025-11-15 10:14:25,607:INFO:_master_model_container: 1
+2025-11-15 10:14:25,608:INFO:_display_container: 2
+2025-11-15 10:14:25,608:INFO:KMeans(random_state=123)
+2025-11-15 10:14:25,609:INFO:create_model() successfully completed......................................
+2025-11-15 10:15:27,966:INFO:Initializing assign_model()
+2025-11-15 10:15:27,966:INFO:assign_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000027A1C27DDD0>, model=KMeans(random_state=123), transformation=False, score=True, verbose=True)
+2025-11-15 10:15:27,966:INFO:Checking exceptions
+2025-11-15 10:15:27,966:INFO:Determining Trained Model
+2025-11-15 10:15:27,966:INFO:Trained Model : K-Means Clustering
+2025-11-15 10:15:27,966:INFO:Copying data
+2025-11-15 10:15:27,968:INFO:(229, 6)
+2025-11-15 10:15:27,968:INFO:assign_model() successfully completed......................................
+2025-11-15 10:16:38,958:INFO:Initializing plot_model()
+2025-11-15 10:16:38,958:INFO:plot_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000027A1C27DDD0>, estimator=KMeans(random_state=123), plot=cluster, scale=1, save=False, fold=None, fit_kwargs=None, plot_kwargs=None, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2025-11-15 10:16:38,958:INFO:Checking exceptions
+2025-11-15 10:16:38,960:INFO:Preloading libraries
+2025-11-15 10:16:38,961:INFO:Copying training dataset
+2025-11-15 10:16:38,961:INFO:Plot type: cluster
+2025-11-15 10:16:38,962:INFO:SubProcess assign_model() called ==================================
+2025-11-15 10:16:38,962:INFO:Initializing assign_model()
+2025-11-15 10:16:38,963:INFO:assign_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000027A1C27DDD0>, model=KMeans(random_state=123), transformation=True, score=True, verbose=False)
+2025-11-15 10:16:38,963:INFO:Checking exceptions
+2025-11-15 10:16:38,963:INFO:Determining Trained Model
+2025-11-15 10:16:38,963:INFO:Trained Model : K-Means Clustering
+2025-11-15 10:16:38,963:INFO:Copying data
+2025-11-15 10:16:39,014:INFO:Transformation parameter set to True. Assigned clusters are attached on transformed dataset.
+2025-11-15 10:16:39,015:INFO:(229, 22)
+2025-11-15 10:16:39,015:INFO:assign_model() successfully completed......................................
+2025-11-15 10:16:39,016:INFO:SubProcess assign_model() end ==================================
+2025-11-15 10:16:39,016:INFO:Fitting PCA()
+2025-11-15 10:16:39,022:INFO:Sorting dataframe
+2025-11-15 10:16:39,023:INFO:Rendering Visual
+2025-11-15 10:16:40,196:INFO:Visual Rendered Successfully
+2025-11-15 10:16:40,320:INFO:plot_model() successfully completed......................................
+2025-11-15 10:18:02,505:INFO:Initializing save_model()
+2025-11-15 10:18:02,505:INFO:save_model(model=KMeans(random_state=123), model_name=welcome_survey_clustering_pipeline_v1, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\bodek\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 Trans...
+                                    transformer=OrdinalEncoder(cols=['gender'],
+                                                               handle_missing='return_nan',
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True)))]), verbose=False, use_case=MLUsecase.CLUSTERING, kwargs={})
+2025-11-15 10:18:02,505:INFO:Adding model into prep_pipe
+2025-11-15 10:18:02,521:INFO:welcome_survey_clustering_pipeline_v1.pkl saved in current working directory
+2025-11-15 10:18:02,546:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))])
+2025-11-15 10:18:02,547:INFO:save_model() successfully completed......................................
+2025-11-15 10:19:35,417:INFO:Initializing load_model()
+2025-11-15 10:19:35,417:INFO:load_model(model_name=welcome_survey_clustering_pipeline_v1, platform=None, authentication=None, verbose=True)
+2025-11-15 10:20:32,820:INFO:Initializing predict_model()
+2025-11-15 10:20:32,820:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000027A1C27DDD0>, estimator=Pipeline(memory=FastMemory(location=C:\Users\bodek\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 Trans...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 10:20:32,821:INFO:Set up data.
+2025-11-15 10:23:30,157:INFO:PyCaret ClusteringExperiment
+2025-11-15 10:23:30,157:INFO:Logging name: cluster-default-name
+2025-11-15 10:23:30,157:INFO:ML Usecase: MLUsecase.CLUSTERING
+2025-11-15 10:23:30,157:INFO:version 3.3.2
+2025-11-15 10:23:30,159:INFO:Initializing setup()
+2025-11-15 10:23:30,159:INFO:self.USI: 72f6
+2025-11-15 10:23:30,159:INFO:self._variable_keys: {'memory', 'pipeline', 'gpu_param', 'logging_param', 'html_param', 'exp_id', 'seed', 'gpu_n_jobs_param', 'n_jobs_param', 'exp_name_log', 'X', 'data', 'log_plots_param', '_available_plots', '_ml_usecase', 'USI', 'idx'}
+2025-11-15 10:23:30,159:INFO:Checking environment
+2025-11-15 10:23:30,159:INFO:python_version: 3.11.13
+2025-11-15 10:23:30,159:INFO:python_build: ('main', 'Jun  5 2025 13:03:15')
+2025-11-15 10:23:30,159:INFO:machine: AMD64
+2025-11-15 10:23:30,159:INFO:platform: Windows-10-10.0.26100-SP0
+2025-11-15 10:23:30,159:INFO:Memory: svmem(total=6287331328, available=872415232, percent=86.1, used=5414916096, free=872415232)
+2025-11-15 10:23:30,159:INFO:Physical Core: 6
+2025-11-15 10:23:30,159:INFO:Logical Core: 12
+2025-11-15 10:23:30,159:INFO:Checking libraries
+2025-11-15 10:23:30,159:INFO:System:
+2025-11-15 10:23:30,159:INFO:    python: 3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]
+2025-11-15 10:23:30,161:INFO:executable: C:\Users\bodek\.conda\envs\od_zera_do_ai\python.exe
+2025-11-15 10:23:30,161:INFO:   machine: Windows-10-10.0.26100-SP0
+2025-11-15 10:23:30,161:INFO:PyCaret required dependencies:
+2025-11-15 10:23:30,161:INFO:                 pip: 25.2
+2025-11-15 10:23:30,161:INFO:          setuptools: 78.1.1
+2025-11-15 10:23:30,161:INFO:             pycaret: 3.3.2
+2025-11-15 10:23:30,161:INFO:             IPython: 9.5.0
+2025-11-15 10:23:30,161:INFO:          ipywidgets: 8.1.8
+2025-11-15 10:23:30,161:INFO:                tqdm: 4.67.1
+2025-11-15 10:23:30,161:INFO:               numpy: 1.26.4
+2025-11-15 10:23:30,161:INFO:              pandas: 1.5.3
+2025-11-15 10:23:30,161:INFO:              jinja2: 3.1.6
+2025-11-15 10:23:30,161:INFO:               scipy: 1.11.4
+2025-11-15 10:23:30,162:INFO:              joblib: 1.3.2
+2025-11-15 10:23:30,162:INFO:             sklearn: 1.4.2
+2025-11-15 10:23:30,162:INFO:                pyod: 2.0.5
+2025-11-15 10:23:30,162:INFO:            imblearn: 0.14.0
+2025-11-15 10:23:30,162:INFO:   category_encoders: 2.7.0
+2025-11-15 10:23:30,162:INFO:            lightgbm: 4.6.0
+2025-11-15 10:23:30,162:INFO:               numba: 0.62.1
+2025-11-15 10:23:30,162:INFO:            requests: 2.32.5
+2025-11-15 10:23:30,162:INFO:          matplotlib: 3.10.6
+2025-11-15 10:23:30,162:INFO:          scikitplot: 0.3.7
+2025-11-15 10:23:30,162:INFO:         yellowbrick: 1.5
+2025-11-15 10:23:30,162:INFO:              plotly: 6.3.0
+2025-11-15 10:23:30,162:INFO:    plotly-resampler: Not installed
+2025-11-15 10:23:30,162:INFO:             kaleido: 0.2.1
+2025-11-15 10:23:30,162:INFO:           schemdraw: 0.15
+2025-11-15 10:23:30,162:INFO:         statsmodels: 0.14.5
+2025-11-15 10:23:30,162:INFO:              sktime: 0.26.0
+2025-11-15 10:23:30,162:INFO:               tbats: 1.1.3
+2025-11-15 10:23:30,162:INFO:            pmdarima: 2.0.4
+2025-11-15 10:23:30,164:INFO:              psutil: 7.0.0
+2025-11-15 10:23:30,164:INFO:          markupsafe: 3.0.2
+2025-11-15 10:23:30,164:INFO:             pickle5: Not installed
+2025-11-15 10:23:30,164:INFO:         cloudpickle: 3.1.2
+2025-11-15 10:23:30,164:INFO:         deprecation: 2.1.0
+2025-11-15 10:23:30,164:INFO:              xxhash: 3.6.0
+2025-11-15 10:23:30,164:INFO:           wurlitzer: 3.1.1
+2025-11-15 10:23:30,164:INFO:PyCaret optional dependencies:
+2025-11-15 10:23:30,165:INFO:                shap: Not installed
+2025-11-15 10:23:30,165:INFO:           interpret: Not installed
+2025-11-15 10:23:30,165:INFO:                umap: 0.5.9.post2
+2025-11-15 10:23:30,165:INFO:     ydata_profiling: Not installed
+2025-11-15 10:23:30,165:INFO:  explainerdashboard: Not installed
+2025-11-15 10:23:30,165:INFO:             autoviz: Not installed
+2025-11-15 10:23:30,165:INFO:           fairlearn: Not installed
+2025-11-15 10:23:30,165:INFO:          deepchecks: Not installed
+2025-11-15 10:23:30,165:INFO:             xgboost: Not installed
+2025-11-15 10:23:30,165:INFO:            catboost: Not installed
+2025-11-15 10:23:30,165:INFO:              kmodes: Not installed
+2025-11-15 10:23:30,165:INFO:             mlxtend: Not installed
+2025-11-15 10:23:30,165:INFO:       statsforecast: Not installed
+2025-11-15 10:23:30,165:INFO:        tune_sklearn: Not installed
+2025-11-15 10:23:30,165:INFO:                 ray: Not installed
+2025-11-15 10:23:30,166:INFO:            hyperopt: Not installed
+2025-11-15 10:23:30,166:INFO:              optuna: Not installed
+2025-11-15 10:23:30,166:INFO:               skopt: Not installed
+2025-11-15 10:23:30,166:INFO:              mlflow: Not installed
+2025-11-15 10:23:30,166:INFO:              gradio: Not installed
+2025-11-15 10:23:30,166:INFO:             fastapi: Not installed
+2025-11-15 10:23:30,166:INFO:             uvicorn: Not installed
+2025-11-15 10:23:30,166:INFO:              m2cgen: Not installed
+2025-11-15 10:23:30,166:INFO:           evidently: Not installed
+2025-11-15 10:23:30,166:INFO:               fugue: Not installed
+2025-11-15 10:23:30,166:INFO:           streamlit: 1.51.0
+2025-11-15 10:23:30,166:INFO:             prophet: Not installed
+2025-11-15 10:23:30,166:INFO:None
+2025-11-15 10:23:30,166:INFO:Set up data.
+2025-11-15 10:23:30,171:INFO:Set up index.
+2025-11-15 10:23:30,171:INFO:Assigning column types.
+2025-11-15 10:23:30,174:INFO:Engine successfully changes for model 'kmeans' to 'sklearn'.
+2025-11-15 10:23:30,175:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2025-11-15 10:23:30,175:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:23:30,175:INFO:Engine for model 'dbscan' has not been set explicitly, hence returning None.
+2025-11-15 10:23:30,175:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:23:30,175:INFO:Engine successfully changes for model 'dbscan' to 'sklearn'.
+2025-11-15 10:23:30,175:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:23:30,175:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:23:30,178:INFO:Preparing preprocessing pipeline...
+2025-11-15 10:23:30,178:INFO:Set up simple imputation.
+2025-11-15 10:23:30,183:INFO:Set up encoding of ordinal features.
+2025-11-15 10:23:30,183:INFO:Set up encoding of categorical features.
+2025-11-15 10:23:30,256:INFO:Finished creating preprocessing pipeline.
+2025-11-15 10:23:30,271:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\bodek\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 Trans...
+                                    transformer=OrdinalEncoder(cols=['gender'],
+                                                               handle_missing='return_nan',
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True)))])
+2025-11-15 10:23:30,271:INFO:Creating final display dataframe.
+2025-11-15 10:23:30,321:INFO:Setup _display_container:                  Description                 Value
+0                 Session id                   123
+1        Original data shape              (229, 5)
+2     Transformed data shape             (229, 21)
+3       Categorical features                     5
+4   Rows with missing values                 13.1%
+5                 Preprocess                  True
+6            Imputation type                simple
+7         Numeric imputation                  mean
+8     Categorical imputation                  mode
+9   Maximum one-hot encoding                    -1
+10           Encoding method                  None
+11                  CPU Jobs                    -1
+12                   Use GPU                 False
+13            Log Experiment                 False
+14           Experiment Name  cluster-default-name
+15                       USI                  72f6
+2025-11-15 10:23:30,321:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:23:30,327:WARNING:
+'kmodes' is a soft dependency and not included in the pycaret installation. Please run: `pip install kmodes` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2025-11-15 10:23:30,328:INFO:setup() successfully completed in 0.17s...............
+2025-11-15 10:23:54,375:INFO:Initializing create_model()
+2025-11-15 10:23:54,377:INFO:create_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000027A1D2A7D90>, estimator=kmeans, num_clusters=8, fraction=0.05, ground_truth=None, round=4, fit_kwargs=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, raise_num_clusters=False, display=None, kwargs={})
+2025-11-15 10:23:54,377:INFO:Checking exceptions
+2025-11-15 10:23:54,446:INFO:Importing untrained model
+2025-11-15 10:23:54,449:INFO:K-Means Clustering Imported successfully
+2025-11-15 10:23:54,454:INFO:Fitting Model
+2025-11-15 10:23:54,494:WARNING:C:\Users\bodek\.conda\envs\od_zera_do_ai\Lib\site-packages\sklearn\cluster\_kmeans.py:1446: UserWarning:
+
+KMeans is known to have a memory leak on Windows with MKL, when there are less chunks than available threads. You can avoid it by setting the environment variable OMP_NUM_THREADS=1.
+
+
+2025-11-15 10:23:54,505:INFO:KMeans(random_state=123)
+2025-11-15 10:23:54,506:INFO:create_models() successfully completed......................................
+2025-11-15 10:23:54,509:INFO:Uploading results into container
+2025-11-15 10:23:54,510:INFO:Uploading model into container now
+2025-11-15 10:23:54,516:INFO:_master_model_container: 1
+2025-11-15 10:23:54,516:INFO:_display_container: 2
+2025-11-15 10:23:54,517:INFO:KMeans(random_state=123)
+2025-11-15 10:23:54,517:INFO:create_model() successfully completed......................................
+2025-11-15 10:23:58,396:INFO:Initializing assign_model()
+2025-11-15 10:23:58,396:INFO:assign_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000027A1D2A7D90>, model=KMeans(random_state=123), transformation=False, score=True, verbose=True)
+2025-11-15 10:23:58,396:INFO:Checking exceptions
+2025-11-15 10:23:58,396:INFO:Determining Trained Model
+2025-11-15 10:23:58,396:INFO:Trained Model : K-Means Clustering
+2025-11-15 10:23:58,396:INFO:Copying data
+2025-11-15 10:23:58,403:INFO:(229, 6)
+2025-11-15 10:23:58,404:INFO:assign_model() successfully completed......................................
+2025-11-15 10:24:53,721:INFO:Initializing plot_model()
+2025-11-15 10:24:53,721:INFO:plot_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000027A1D2A7D90>, estimator=KMeans(random_state=123), plot=cluster, scale=1, save=False, fold=None, fit_kwargs=None, plot_kwargs=None, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2025-11-15 10:24:53,722:INFO:Checking exceptions
+2025-11-15 10:24:53,724:INFO:Preloading libraries
+2025-11-15 10:24:53,724:INFO:Copying training dataset
+2025-11-15 10:24:53,724:INFO:Plot type: cluster
+2025-11-15 10:24:53,725:INFO:SubProcess assign_model() called ==================================
+2025-11-15 10:24:53,725:INFO:Initializing assign_model()
+2025-11-15 10:24:53,725:INFO:assign_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000027A1D2A7D90>, model=KMeans(random_state=123), transformation=True, score=True, verbose=False)
+2025-11-15 10:24:53,725:INFO:Checking exceptions
+2025-11-15 10:24:53,725:INFO:Determining Trained Model
+2025-11-15 10:24:53,725:INFO:Trained Model : K-Means Clustering
+2025-11-15 10:24:53,725:INFO:Copying data
+2025-11-15 10:24:53,777:INFO:Transformation parameter set to True. Assigned clusters are attached on transformed dataset.
+2025-11-15 10:24:53,778:INFO:(229, 22)
+2025-11-15 10:24:53,778:INFO:assign_model() successfully completed......................................
+2025-11-15 10:24:53,778:INFO:SubProcess assign_model() end ==================================
+2025-11-15 10:24:53,779:INFO:Fitting PCA()
+2025-11-15 10:24:53,782:INFO:Sorting dataframe
+2025-11-15 10:24:53,782:INFO:Rendering Visual
+2025-11-15 10:24:53,829:INFO:Visual Rendered Successfully
+2025-11-15 10:24:53,958:INFO:plot_model() successfully completed......................................
+2025-11-15 10:25:09,395:INFO:Initializing save_model()
+2025-11-15 10:25:09,395:INFO:save_model(model=KMeans(random_state=123), model_name=welcome_survey_clustering_pipeline_v2, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\bodek\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 Trans...
+                                    transformer=OrdinalEncoder(cols=['gender'],
+                                                               handle_missing='return_nan',
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True)))]), verbose=False, use_case=MLUsecase.CLUSTERING, kwargs={})
+2025-11-15 10:25:09,395:INFO:Adding model into prep_pipe
+2025-11-15 10:25:09,403:INFO:welcome_survey_clustering_pipeline_v2.pkl saved in current working directory
+2025-11-15 10:25:09,412:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))])
+2025-11-15 10:25:09,412:INFO:save_model() successfully completed......................................
+2025-11-15 10:25:29,636:INFO:Initializing load_model()
+2025-11-15 10:25:29,636:INFO:load_model(model_name=welcome_survey_clustering_pipeline_v2, platform=None, authentication=None, verbose=True)
+2025-11-15 10:25:39,929:INFO:Initializing predict_model()
+2025-11-15 10:25:39,930:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000027A1D2A7D90>, estimator=Pipeline(memory=FastMemory(location=C:\Users\bodek\AppData\Local\Temp\joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 Trans...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 10:25:39,930:INFO:Set up data.
+2025-11-15 11:00:26,385:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:00:26,385:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:00:26,385:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:00:26,385:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:04:26,414:INFO:Initializing load_model()
+2025-11-15 11:04:26,414:INFO:load_model(model_name=welcome_survey_clustering_pipeline_v3, platform=None, authentication=None, verbose=True)
+2025-11-15 11:04:46,408:INFO:Initializing load_model()
+2025-11-15 11:04:46,408:INFO:load_model(model_name=welcome_survey_clustering_pipeline_v2, platform=None, authentication=None, verbose=True)
+2025-11-15 11:04:50,477:INFO:Initializing predict_model()
+2025-11-15 11:04:50,477:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000024F296D9F50>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:04:50,477:INFO:Set up data.
+2025-11-15 11:24:38,214:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:24:38,215:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:24:38,215:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:24:38,215:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:24:39,727:INFO:Initializing load_model()
+2025-11-15 11:24:39,727:INFO:load_model(model_name=welcome_survey_clustering_pipeline_v2, platform=None, authentication=None, verbose=True)
+2025-11-15 11:24:39,774:INFO:Initializing predict_model()
+2025-11-15 11:24:39,775:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000013801E83F50>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:24:39,775:INFO:Set up data.
+2025-11-15 11:24:39,992:INFO:Initializing predict_model()
+2025-11-15 11:24:39,992:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380AE52610>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:24:39,992:INFO:Set up data.
+2025-11-15 11:24:56,326:INFO:Initializing predict_model()
+2025-11-15 11:24:56,326:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000013802082610>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:24:56,326:INFO:Set up data.
+2025-11-15 11:25:07,769:INFO:Initializing predict_model()
+2025-11-15 11:25:07,769:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380B0C0250>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:25:07,769:INFO:Set up data.
+2025-11-15 11:25:18,382:INFO:Initializing predict_model()
+2025-11-15 11:25:18,383:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380CAB5010>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:25:18,383:INFO:Set up data.
+2025-11-15 11:25:28,909:INFO:Initializing predict_model()
+2025-11-15 11:25:28,909:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380BA0B990>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:25:28,910:INFO:Set up data.
+2025-11-15 11:25:35,652:INFO:Initializing predict_model()
+2025-11-15 11:25:35,652:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380B164D10>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:25:35,652:INFO:Set up data.
+2025-11-15 11:26:03,417:INFO:Initializing predict_model()
+2025-11-15 11:26:03,418:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380B0C4C50>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:26:03,418:INFO:Set up data.
+2025-11-15 11:26:16,698:INFO:Initializing predict_model()
+2025-11-15 11:26:16,698:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380B9AEF10>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:26:16,698:INFO:Set up data.
+2025-11-15 11:32:12,546:INFO:Initializing predict_model()
+2025-11-15 11:32:12,546:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x0000013802083390>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:32:12,546:INFO:Set up data.
+2025-11-15 11:33:22,447:INFO:Initializing predict_model()
+2025-11-15 11:33:22,447:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380B133110>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:33:22,447:INFO:Set up data.
+2025-11-15 11:33:38,914:INFO:Initializing predict_model()
+2025-11-15 11:33:38,914:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380AEF60D0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:33:38,914:INFO:Set up data.
+2025-11-15 11:33:43,136:INFO:Initializing predict_model()
+2025-11-15 11:33:43,137:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380CB426D0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:33:43,137:INFO:Set up data.
+2025-11-15 11:33:46,162:INFO:Initializing predict_model()
+2025-11-15 11:33:46,162:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380CACA710>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:33:46,162:INFO:Set up data.
+2025-11-15 11:34:00,018:INFO:Initializing predict_model()
+2025-11-15 11:34:00,018:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380AEF5850>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:34:00,018:INFO:Set up data.
+2025-11-15 11:34:07,326:INFO:Initializing predict_model()
+2025-11-15 11:34:07,327:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380CAC2290>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:34:07,327:INFO:Set up data.
+2025-11-15 11:34:09,510:INFO:Initializing predict_model()
+2025-11-15 11:34:09,510:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380B1B8A10>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:34:09,510:INFO:Set up data.
+2025-11-15 11:34:27,133:INFO:Initializing predict_model()
+2025-11-15 11:34:27,133:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380BA09410>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:34:27,133:INFO:Set up data.
+2025-11-15 11:34:41,233:INFO:Initializing predict_model()
+2025-11-15 11:34:41,233:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380B956250>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:34:41,233:INFO:Set up data.
+2025-11-15 11:34:45,331:INFO:Initializing predict_model()
+2025-11-15 11:34:45,332:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001380B9C2E90>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:34:45,332:INFO:Set up data.
+2025-11-15 11:42:16,128:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:42:16,128:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:42:16,128:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:42:16,128:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-11-15 11:42:17,624:INFO:Initializing load_model()
+2025-11-15 11:42:17,624:INFO:load_model(model_name=welcome_survey_clustering_pipeline_v2, platform=None, authentication=None, verbose=True)
+2025-11-15 11:42:17,666:INFO:Initializing predict_model()
+2025-11-15 11:42:17,667:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001FF23A09410>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:42:17,667:INFO:Set up data.
+2025-11-15 11:42:17,865:INFO:Initializing predict_model()
+2025-11-15 11:42:17,866:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001FF29C06350>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:42:17,866:INFO:Set up data.
+2025-11-15 11:42:33,268:INFO:Initializing predict_model()
+2025-11-15 11:42:33,268:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001FF29CA80D0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:42:33,268:INFO:Set up data.
+2025-11-15 11:42:35,281:INFO:Initializing predict_model()
+2025-11-15 11:42:35,281:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001FF2A7183D0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:42:35,281:INFO:Set up data.
+2025-11-15 11:42:39,147:INFO:Initializing predict_model()
+2025-11-15 11:42:39,148:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001FF2B828690>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:42:39,148:INFO:Set up data.
+2025-11-15 11:42:43,262:INFO:Initializing predict_model()
+2025-11-15 11:42:43,262:INFO:predict_model(self=<pycaret.clustering.oop.ClusteringExperiment object at 0x000001FF2B874390>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=[], transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place', 'gender'],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('ordinal_encoding',
+                 TransformerWrapper(include=['gender'],
+                                    transfo...
+                                                               mapping=[{'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Kobieta      0
+Mê¿czyzna    1
+NaN         -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['age', 'edu_level', 'fav_animals',
+                                             'fav_place'],
+                                    transformer=OneHotEncoder(cols=['age',
+                                                                    'edu_level',
+                                                                    'fav_animals',
+                                                                    'fav_place'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('trained_model', KMeans(random_state=123))]), ml_usecase=None)
+2025-11-15 11:42:43,262:INFO:Set up data.
